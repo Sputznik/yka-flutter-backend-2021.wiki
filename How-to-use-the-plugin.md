@@ -18,4 +18,21 @@
 3. status: publish[by default its draft]
 > **Now simply POST THE REQUEST with all the required details**
 
+### How to add attachment to a conversation ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/v2/media/**
+> **Headers required**
+1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+#### For image [.jpeg file]
+1. Content-Type: image/jpeg
+2. Content-Disposition: attachment; filename="filename.jpeg"
+> **Body Parameters**
+1. file: _**file_path**_
+2. post: _**id of the conversation**_
+> **Now simply POST THE REQUEST**
+
+> Once the image has been uploaded use its **id** from the response and update a particular conversation with body parameter _**featured_media: id_of_the_image**_
+
+**Endpoint for updating a conversation** https://app.ykasandbox.com/wp-json/yka/v1/conversations/your_conversation_id
+
 **Reference:** https://github.com/Sputznik/auth/blob/master/lib/helpers/wp.dart
