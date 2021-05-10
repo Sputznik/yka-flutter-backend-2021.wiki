@@ -32,13 +32,12 @@
 2. Content-Disposition: attachment; filename="filename.jpeg"
 > **Body Parameters**
 1. file: _**file_path**_
-2. post: _**id of the conversation**_
 > **Now simply POST THE REQUEST**
 
 > Once the image has been uploaded use its **id** from the response and update a **particular conversation with**  
 
 > **Body Parameters**
-1. _**featured_media: id_of_the_image**_
+1. post: _**id of the conversation**_
 
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_
