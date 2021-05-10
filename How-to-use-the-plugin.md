@@ -12,7 +12,7 @@
 1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/conversations/**
 
 > **Headers required**
-1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
 1. title
@@ -24,9 +24,9 @@
 
 ### How to add attachment to a conversation ?
 
-1. Endpoint **https://app.ykasandbox.com/wp-json/v2/media/**
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
 > **Headers required**
-1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_
 ## For image [.jpeg file]
 1. Content-Type: image/jpeg
 2. Content-Disposition: attachment; filename="filename.jpeg"
@@ -41,7 +41,7 @@
 1. _**featured_media: id_of_the_image**_
 
 > **Headers required**
-1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_
 2. Content-Type: application/x-www-form-urlencoded
 
 **Endpoint for updating a conversation** https://app.ykasandbox.com/wp-json/yka/v1/conversations/your_conversation_id
@@ -61,7 +61,7 @@
 1. _**post: id_of_the_conversation**_
 
 > **Headers required**
-1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_
 2. Content-Type: application/x-www-form-urlencoded
  
 **Endpoint for updating an attachment** https://app.ykasandbox.com/wp-json/wp/v2/media/attachment_id
