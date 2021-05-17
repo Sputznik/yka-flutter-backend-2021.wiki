@@ -1,4 +1,4 @@
-### How to create application password ?
+## How to create application password ?
 
 1. Endpoint
 **https://app.ykasandbox.com/wp-admin/admin-ajax.php?action=auth_with_flutter&ukey=your_base64encoded_username&pkey=your_base64encoded_password**
@@ -7,9 +7,9 @@
 
 ***
 
-### How to create a new conversation ?
+## How to create a new conversation ?
 
-1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/conversations/**
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/conversation/**
 
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
@@ -22,9 +22,9 @@
 
 ***
 
-### How to add attachment to a conversation ?
+## How to add attachment to a conversation ?
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
-## For image [.jpeg file]
+### For image [.jpeg file]
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_
 2. Content-Disposition: attachment; filename="filename.jpeg"
@@ -35,7 +35,7 @@
 
 ***
 
-## For audio [.mp3 file]
+### For audio [.mp3 file]
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
 2. Content-Disposition: attachment; filename="filename.mp3"
@@ -43,3 +43,45 @@
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
 > **Now simply POST THE REQUEST**
+
+***
+
+## How to create a new comment ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. title
+2. content
+3. status: publish[by default its draft]
+4. parent: _**conversation_id**_
+> **Now simply POST THE REQUEST**
+
+***
+
+## How to add attachment to a comment ?
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
+### For image [.jpeg file]
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_
+2. Content-Disposition: attachment; filename="filename.jpeg"
+> **Body Parameters**
+1. file: _**file_path**_
+2. post: _**id of the comment**_
+> **Now simply POST THE REQUEST**
+
+***
+
+### For audio [.mp3 file]
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Disposition: attachment; filename="filename.mp3"
+> **Body Parameters**
+1. file: _**file_path**_
+2. post: _**id of the comment**_
+> **Now simply POST THE REQUEST**
+
+ **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
