@@ -22,6 +22,35 @@
 
 ***
 
+## How to add tags to a conversation ?
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/topics**
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. name: _**TAG_NAME**_
+> **Now simply POST THE REQUEST**
+
+#### Once the tag has been added use its _`ID`_ from the response and update a particular conversation with:
+
+> **Headers**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+
+> **Body Parameters**
+
+**For adding a single tag**
+
+1. topics: _**tag_id**_ 
+
+**For adding multiple tags**
+
+1. topics: _**tag_id_1**_, _**tag_id_2**_, .... 
+
+**Endpoint for updating a conversation https://app.ykasandbox.com/wp-json/wp/v2/conversation/your_conversation_id**
+
+***
+
 ## How to add attachment to a conversation ?
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
 ### For image [.jpeg file]
