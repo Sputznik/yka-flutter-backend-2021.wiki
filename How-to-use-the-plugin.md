@@ -60,6 +60,7 @@
 2. content
 3. status: publish[by default its draft]
 4. parent: _**conversation_id**_
+5. quoted-comment: _**parent-comment-id**_
 > **Now simply POST THE REQUEST**
 
 ***
