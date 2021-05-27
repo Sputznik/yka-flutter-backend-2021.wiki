@@ -87,3 +87,25 @@
 > **Now simply POST THE REQUEST**
 
  **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
+
+### Pagination Endpoint :
+
+#### For Conversations
+**https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page**
+
+#### For Comments assigned to a single-conversation
+**https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id&page=page_number&per_page=total_posts_per_page**
+
+#### `NOTE:`
+1. **page**     : Current page number
+2. **per_page** : Total number of records to return in one request, specified as an integer from 1 to 100.
+
+**Reference : https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/#pagination-parameters**
+
+
+
+
+
+
+
+
