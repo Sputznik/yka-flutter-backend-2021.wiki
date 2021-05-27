@@ -18,6 +18,7 @@
 1. title
 2. content
 3. status: publish[by default its draft]
+4. tags: [tag_1, tag_2 ,....]
 > **Now simply POST THE REQUEST**
 
 
