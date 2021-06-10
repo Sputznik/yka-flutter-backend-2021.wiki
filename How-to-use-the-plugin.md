@@ -1,3 +1,16 @@
+## User Registration 
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/register**
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. username
+2. password 
+3. email
+#### `NOTE: All parameters are required` 
+***
+
+
 ## How to create application password ?
 
 1. Endpoint
