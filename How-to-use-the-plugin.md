@@ -39,10 +39,10 @@
 
 ## How to add attachment to a conversation ?
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
-### For image [.jpeg file]
+### For image
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_
-2. Content-Disposition: attachment; filename="filename.jpeg"
+2. Content-Disposition: attachment; filename="filename.jpeg" **`(Allowed Image types: .jpg, .jpeg, .png, .gif, .ico)`**
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
@@ -53,7 +53,7 @@
 ### For audio [.mp3 file]
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
-2. Content-Disposition: attachment; filename="filename.mp3"
+2. Content-Disposition: attachment; filename="filename.mp3" **`(Allowed Audio types: .mp3, .m4a, .ogg, .wav)`**
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
