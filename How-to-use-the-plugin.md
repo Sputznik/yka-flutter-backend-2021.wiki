@@ -50,7 +50,7 @@
 
 ***
 
-### For audio [.mp3 file]
+### For audio
 > **Headers required**
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
 2. Content-Disposition: attachment; filename="filename.mp3" **`(Allowed Audio types: .mp3, .m4a, .ogg, .wav)`**
