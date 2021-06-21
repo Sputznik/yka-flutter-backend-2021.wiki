@@ -102,7 +102,7 @@
 
  **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
 
-## How to add user preference ?
+## How to add user topics ?
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
 
@@ -110,7 +110,7 @@
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
-1. user_preference: topic_1_id, topic_2_id,...
+1. user_topics: topic_1_id, topic_2_id,...
 > **Now simply send PUT REQUEST**
 
 
