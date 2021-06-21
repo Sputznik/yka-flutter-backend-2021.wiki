@@ -102,10 +102,27 @@
 
  **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
 
+## How to add user preference ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. user_preference: topic_1_id, topic_2_id,...
+> **Now simply send PUT REQUEST**
+
+
+***
+
 ### Pagination Endpoint :
 
-#### For Conversations
+#### Conversations
+1. Get all conversations
 **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page**
+2. Get conversations based on topics
+**https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page&topics=topic_1_id,topic_2_id,...**
 
 #### For Comments assigned to a single-conversation
 **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id&page=page_number&per_page=total_posts_per_page**
@@ -115,11 +132,3 @@
 2. **per_page** : Total number of records to return in one request, specified as an integer from 1 to 100.
 
 **Reference : https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/#pagination-parameters**
-
-
-
-
-
-
-
-
