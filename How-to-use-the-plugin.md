@@ -118,7 +118,8 @@
 
 ### Topics Endpoint:
 
-1. Endpoint for fetching all the topics **https://app.ykasandbox.com/wp-json/wp/v2/topics/**
+1. Get all the topics **https://app.ykasandbox.com/wp-json/wp/v2/topics/**
+2. Get topics based on **`topic_name`** **https://app.ykasandbox.com/wp-json/wp/v2/topics/?search=topic_name**
 
 ***
 
