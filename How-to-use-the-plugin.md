@@ -116,6 +116,12 @@
 
 ***
 
+### Topics Endpoint:
+
+1. Endpoint for fetching all the topics **https://app.ykasandbox.com/wp-json/wp/v2/topics/**
+
+***
+
 ### Pagination Endpoint :
 
 #### Conversations
