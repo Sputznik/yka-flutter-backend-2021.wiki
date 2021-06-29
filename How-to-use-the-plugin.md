@@ -120,7 +120,7 @@
 
 1. Get all the topics **https://app.ykasandbox.com/wp-json/wp/v2/topics/**
 2. Get topics based on **`topic_name`** **https://app.ykasandbox.com/wp-json/wp/v2/topics/?search=topic_name**
-
+3. Get topics based on **`post_count`** **https://app.ykasandbox.com/wp-json/wp/v2/topics/?order=desc&orderby=count**
 ***
 
 ### Pagination Endpoint :
