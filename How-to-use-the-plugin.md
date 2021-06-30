@@ -4,9 +4,9 @@
 > **Headers required**
 1. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
-1. username
+1. username **`[must be unique]`**
 2. password 
-3. email
+3. email **`[must be unique]`**
 #### `NOTE: All parameters are required` 
 ***
 
@@ -101,6 +101,45 @@
 > **Now simply POST THE REQUEST**
 
  **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
+
+***
+
+## How to update user details ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. description: **User Bio** 
+> **Now simply send PUT REQUEST**
+
+
+***
+
+## How to upload user display picture ?
+
+1. **Upload a new image by following the steps:**  
+  * Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/**
+  * > **Headers required**
+    1. Authorization: Basic _**base64encoded(your_username:your_password)**_
+    2. Content-Disposition: attachment; filename="filename.jpeg"
+    > **Body Parameters**
+    1. file: _**file_path**_
+  * > **Now simply POST THE REQUEST**
+2. **Now update the user display picture by following the steps:**
+  * Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+  * > **Headers required**
+    1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+    2. Content-Type: application/x-www-form-urlencoded
+    > **Body Parameters**
+    1. user_display_picture: **source_url**
+    #### `NOTE:`
+    1. **source_url** : After the image is uploaded check for **source_url** field in the response
+    > **Now simply send PUT REQUEST**
+  
+***
 
 ## How to add user topics ?
 
