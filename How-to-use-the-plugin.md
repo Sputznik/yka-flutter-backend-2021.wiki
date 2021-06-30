@@ -11,6 +11,7 @@
 #### `NOTE:`
 1. All parameters are required
 2. user_topics: **(Must contain at least 3 topics )**
+3. [Get all Topics](https://github.com/Sputznik/yka-flutter-backend-2021/wiki/How-to-use-the-plugin#topics-endpoint)
 ***
 
 
