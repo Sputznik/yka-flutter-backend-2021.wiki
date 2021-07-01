@@ -122,6 +122,7 @@
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
 1. description: **User Bio** 
+2. name: **User display name**
 > **Now simply send PUT REQUEST**
 
 
