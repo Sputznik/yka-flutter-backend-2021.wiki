@@ -12,6 +12,7 @@
 1. All parameters are required
 2. user_topics: **(Must contain at least 3 topics )**
 3. [Get all Topics](https://github.com/Sputznik/yka-flutter-backend-2021/wiki/How-to-use-the-plugin#topics-endpoint)
+4. Response will contain a key called _**new_password**_ . Save its value.
 ***
 
 
@@ -21,6 +22,9 @@
 **https://app.ykasandbox.com/wp-admin/admin-ajax.php?action=auth_with_flutter&ukey=your_base64encoded_username&pkey=your_base64encoded_password**
 2. Response will contain a key called _**new_password**_ . Save its value
 3. Now, in order to make any http requests use **_your_username_** and _**new_password**_ **`( generated using the application password )`** for **authorization**
+
+#### `NOTE:`
+1. Use this endpoint for login only
 
 ***
 
