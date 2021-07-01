@@ -7,7 +7,8 @@
 1. username **`[must be unique]`**
 2. password 
 3. display_name
-4. user_topics: topic_1_id, topic_2_id,...
+4. user_phone
+5. user_topics: topic_1_id, topic_2_id,...
 #### `NOTE:`
 1. All parameters are required
 2. user_topics: **(Must contain at least 3 topics )**
