@@ -11,9 +11,8 @@
 5. user_topics: topic_1_id, topic_2_id,...
 #### `NOTE:`
 1. All parameters are required
-2. user_topics: **(Must contain at least 3 topics )**
-3. [Get all Topics](https://github.com/Sputznik/yka-flutter-backend-2021/wiki/How-to-use-the-plugin#topics-endpoint)
-4. Response will contain a key called _**new_password**_ . Save its value.
+2. user_topics: **(Must contain at least 3 topics. [Get all Topics](https://github.com/Sputznik/yka-flutter-backend-2021/wiki/How-to-use-the-plugin#topics-endpoint) )**
+3. Response will contain a key called _**new_password**_ . Save its value.
 ***
 
 
@@ -123,6 +122,7 @@
 > **Body Parameters**
 1. description: **User Bio** 
 2. name: **User display name**
+3. email
 > **Now simply send PUT REQUEST**
 
 
