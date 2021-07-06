@@ -123,6 +123,7 @@
 1. description: **User Bio** 
 2. name: **User display name**
 3. email
+4. user_city
 > **Now simply send PUT REQUEST**
 
 
@@ -165,6 +166,12 @@
 
 ***
 
+### Users Endpoint:
+
+1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+
+***
+
 ### Topics Endpoint:
 
 1. Get all the topics **https://app.ykasandbox.com/wp-json/wp/v2/topics/**
@@ -179,6 +186,8 @@
 **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page**
 2. Get conversations based on topics
 **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page&topics=topic_1_id,topic_2_id,...**
+3. Get single conversation 
+**https://app.ykasandbox.com/wp-json/wp/v2/conversation/conversation_id**
 
 #### For Comments assigned to a single-conversation
 **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id&page=page_number&per_page=total_posts_per_page**
