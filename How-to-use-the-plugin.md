@@ -169,6 +169,7 @@
 ### Users Endpoint:
 
 1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+2. Get conversations created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?author=user_id**
 
 ***
 
