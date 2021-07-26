@@ -152,7 +152,7 @@
   
 ***
 
-## How to add user topics ?
+## How to follow / unfollow topics ?
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
 
