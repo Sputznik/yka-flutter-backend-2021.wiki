@@ -166,10 +166,26 @@
 
 ***
 
+## How to follow / unfollow a user ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. follow: true / false
+> **Now simply send PUT REQUEST**
+
+
+***
+
 ### Users Endpoint:
 
 1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
 2. Get conversations created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?author=user_id**
+3. Get the **`followers list`** of a user **https://app.ykasandbox.com/wp-json/wp/v2/users/?followers=user_id**
+4. Get the list of people a **`user is following`** **https://app.ykasandbox.com/wp-json/wp/v2/users/?following=user_id**
 
 ***
 
