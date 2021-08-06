@@ -15,6 +15,10 @@
 3. Response will contain a key called _**new_password**_ . Save its value.
 ***
 
+## Signup Validation
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/signup_validation/?username=your_username**
+
+***
 
 ## How to create application password ?
 
