@@ -216,6 +216,8 @@
 **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?page=page_number&per_page=total_posts_per_page&topics=topic_1_id,topic_2_id,...**
 3. Get single conversation 
 **https://app.ykasandbox.com/wp-json/wp/v2/conversation/conversation_id**
+4. Get conversations based on the following list of current user 
+**https://app.ykasandbox.com/wp-json/wp/v2/conversation/?following=current_user_id**
 
 #### For Comments assigned to a single-conversation
 **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id&page=page_number&per_page=total_posts_per_page**
