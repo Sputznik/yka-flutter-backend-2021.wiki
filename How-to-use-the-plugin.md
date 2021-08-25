@@ -116,6 +116,53 @@
 
 ***
 
+## How to edit a conversation ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/conversation/conversation_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. title: new or updated title
+2. content: new or updated conversation
+3. status: publish[by default its draft]
+4. tags: tag_1, tag_2 ,....[Updated list of tags]
+> **Now simply send PUT REQUEST**
+
+***
+
+## How to edit a comment ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/comment_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. content: new or updated comment
+> **Now simply send PUT REQUEST**
+
+***
+
+## How to detach or delete attachments linked to a conversation / comment ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/attachment_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. **Detach attachment ?**
+      1. post: 0
+      * > **Now simply send PUT REQUEST**
+
+2. **Delete attachment ?**
+     1. force: true
+     * > **Now simply send DELETE REQUEST**
+
+***
+
 ## How to update user details ?
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
