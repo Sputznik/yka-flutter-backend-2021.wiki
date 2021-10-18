@@ -20,6 +20,16 @@
 
 ***
 
+## Password Reset
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/password_reset/**
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. username: **your_username**
+2. new_password
+
+***
+
 ## How to create application password ?
 
 1. Endpoint
