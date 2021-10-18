@@ -230,7 +230,7 @@
 2. name: **User display name**
 3. email
 4. user_city
-5. password: *new_paswword*
+5. password: *new_password*
 > **Now simply send PUT REQUEST**
 
 
