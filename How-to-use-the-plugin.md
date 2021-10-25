@@ -153,8 +153,7 @@
 2. Content-Disposition: attachment; filename="filename.jpeg" **`(Allowed Image types: .jpg, .jpeg, .png, .gif, .ico)`**
 > **Body Parameters**
 1. file: _**file_path**_
-2. post: _**id of the learning-capsule**_
-3. description: **slide description**[optional for cover_image]
+2. description: **slide description**[optional for cover_image]
 > **Now simply POST THE REQUEST**
 
 ***
