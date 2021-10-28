@@ -283,6 +283,24 @@
 1. follow: true / false
 > **Now simply send PUT REQUEST**
 
+***
+
+## Bookmarks Endpoint
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/?page=page_number&per_page=total_posts_per_page**
+
+
+## How to add / delete bookmark(s) ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. post_id [Must be an integer]
+
+> **Now simply send POST / DELETE REQUEST**
 
 ***
 
