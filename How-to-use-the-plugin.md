@@ -304,6 +304,16 @@
 
 ***
 
+## How to create or view a capsule discussion ?
+
+1. Check if the current capsule has a conversation_id in the response.
+ * If the **conversation_id** is not null fetch the conversation by going to **https://app.ykasandbox.com/wp-json/wp/v2/conversation/conversation_id**
+ * If the **conversation_id** is null [create a new conversation](#how-to-create-a-new-conversation-) by adding 2 more additional body parameters
+   1. capsule_id: current_capsule_id[Must be an integer]
+   2. author: user_id[by default its current logged in user]
+
+***
+
 ### Users Endpoint:
 
 1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
