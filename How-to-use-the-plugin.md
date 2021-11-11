@@ -287,7 +287,7 @@
 
 ## Bookmarks Endpoint
 
-1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/?page=page_number&per_page=total_posts_per_page**
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/?page=page_number&per_page=total_posts_per_page&post_type=post-type**
 
 
 ## How to add / delete bookmark(s) ?
