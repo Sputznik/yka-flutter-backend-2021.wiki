@@ -378,6 +378,12 @@
 
 ***
 
+### Invites Endpoint
+1. Get all the invites **https://app.ykasandbox.com/wp-json/yka/v1/invites/?page=page_number&per_page=total_invites_per_page**
+2. Get all the invites of a user **https://app.ykasandbox.com/wp-json/yka/v1/invites/?invitee_id=user_id**
+
+***
+
 ### Settings Endpoint:
 
 **https://app.ykasandbox.com/wp-json/yka/v1/settings**
