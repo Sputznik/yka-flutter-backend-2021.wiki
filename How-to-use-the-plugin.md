@@ -285,6 +285,40 @@
 
 ***
 
+## How to invite users ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/invites/**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. invite_link
+   
+#### `NOTE:`
+ 1. invite_link [is required, type: String]
+
+> **Now simply send POST REQUEST**
+
+***
+
+## How to update invites [add new user id to invites table] ?
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. invite_link
+2. new_user_id: *user-id of the newly added user*
+   
+#### `NOTE:`
+ 1. invite_link [is required, type: String]
+ 2. new_user_id [is required, type: integer]
+
+> **Now simply send PUT REQUEST**
+
+***
+
 ## Bookmarks Endpoint
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/?page=page_number&per_page=total_posts_per_page&post_type=post-type-slug**
