@@ -350,13 +350,14 @@
 
 ### Users Endpoint:
 
-1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+1. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id** (/?contex=edit)
 2. Get conversations created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?author=user_id**
 3. Get draft conversations created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/conversation/?author=user_id&status=draft**
 4. Get capsules created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/learning-capsules/?author=user_id**
 5. Get draft capsules created by a specific user **https://app.ykasandbox.com/wp-json/wp/v2/learning-capsules/?author=user_id&status=draft**
 6. Get the **`followers list`** of a user **https://app.ykasandbox.com/wp-json/wp/v2/users/?followers=user_id**
 7. Get the list of people a **`user is following`** **https://app.ykasandbox.com/wp-json/wp/v2/users/?following=user_id**
+8. Get single user **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id/?context=edit** **`context=edit returns additional wp-user data`**
 
 ***
 
