@@ -294,9 +294,11 @@
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
 1. invite_link
+2. timestamp
    
 #### `NOTE:`
  1. invite_link [is required, type: String]
+ 2. timestamp [is required, type: integer]
 
 > **Now simply send POST REQUEST**
 
@@ -310,11 +312,12 @@
 > **Body Parameters**
 1. invite_link
 2. new_user_id: *user-id of the newly added user*
+3. timestamp
    
 #### `NOTE:`
  1. invite_link [is required, type: String]
  2. new_user_id [is required, type: integer]
-
+ 3. timestamp [is required, type: integer]
 > **Now simply send PUT REQUEST**
 
 ***
@@ -382,6 +385,7 @@
 ### Invites Endpoint
 1. Get all the invites **https://app.ykasandbox.com/wp-json/yka/v1/invites/?page=page_number&per_page=total_invites_per_page**
 2. Get all the invites of a user **https://app.ykasandbox.com/wp-json/yka/v1/invites/?invitee_id=user_id**
+3. Check if **`invite link`** has expired  **https://app.ykasandbox.com/wp-json/yka/v1/invites/?invite_link=unique_invite_link**
 
 ***
 
