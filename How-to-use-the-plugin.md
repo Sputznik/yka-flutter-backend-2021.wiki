@@ -383,7 +383,7 @@
 ### Invites Endpoint
 1. Get all the invites **https://app.ykasandbox.com/wp-json/yka/v1/invites/?page=page_number&per_page=total_invites_per_page**
 2. Get all the invites of a user **https://app.ykasandbox.com/wp-json/yka/v1/invites/?invitee_id=user_id**
-3. Check if **`invite link`** has expired  **https://app.ykasandbox.com/wp-json/yka/v1/invites/?timestamp=unique_timestamp**
+3. Check if **`invite link`** has expired  **https://app.ykasandbox.com/wp-json/yka/v1/invites/?timestamp=unique_timestamp** `NOTE: If response is empty it means invite_link has expired`
 
 ***
 
