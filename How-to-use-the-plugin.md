@@ -16,7 +16,7 @@
 ***
 
 ## Signup Validation
-1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/signup_validation/?username=your_username**
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/username_validation/?username=your_username**
 
 ***
 
