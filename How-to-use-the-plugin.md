@@ -16,7 +16,8 @@
 ***
 
 ## Signup Validation
-1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/username_validation/?username=your_username**
+1. Endpoint for `username validation` **https://app.ykasandbox.com/wp-json/yka/v1/username_validation/?username=your_username**
+2. Endpoint for `user phone number validation` **https://app.ykasandbox.com/wp-json/yka/v1/userphone_validation/?user_phone=user_phone_number**
 
 ***
 
@@ -346,6 +347,20 @@
  * If the **conversation_id** is null [create a new conversation](#how-to-create-a-new-conversation-) by adding 2 more additional body parameters
    1. capsule_id: current_capsule_id[Must be an integer]
    2. author: user_id[by default its current logged in user]
+
+***
+
+### Endpoint to delete a specific: 
+
+1. Conversation **https://app.ykasandbox.com/wp-json/wp/v2/conversation/conversation_id**
+2. Comment **https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/comment_id**
+3. Capsule **https://app.ykasandbox.com/wp-json/wp/v2/learning-capsules/capsule_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+
+> **Now simply send DELETE REQUEST**
 
 ***
 
