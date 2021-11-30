@@ -31,6 +31,15 @@
 
 ***
 
+## Password Validation
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/user_password_validation/**
+> **Headers required**
+1. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. password: **old_password**
+
+***
+
 ## How to create application password ?
 
 1. Endpoint
