@@ -17,7 +17,8 @@
 
 ## Signup Validation
 1. Endpoint for `username validation` **https://app.ykasandbox.com/wp-json/yka/v1/username_validation/?username=your_username**
-2. Endpoint for `user phone number validation` **https://app.ykasandbox.com/wp-json/yka/v1/userphone_validation/?user_phone=user_phone_number**
+2. Endpoint for `user phone number validation` **https://app.ykasandbox.com/wp-json/yka/v1/userphone_validation/?user_phone=user_phone_number** `NOTE: 'exists': true means phone number is already taken`
+
 
 ***
 
