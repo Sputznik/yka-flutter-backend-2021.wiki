@@ -262,6 +262,24 @@
 5. password: *new_password*
 > **Now simply send PUT REQUEST**
 
+***
+
+## How to update user device details ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. user_device_details[fcm_token]: fcm-token 
+2. user_device_details[login_status]: true / false
+
+#### `NOTE:`
+ 1. fcm_token [is required, type: String]
+ 2. login_status [is required, type: boolean]
+
+> **Now simply send PUT REQUEST**
 
 ***
 
