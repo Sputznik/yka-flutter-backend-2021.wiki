@@ -368,6 +368,23 @@
 
 ***
 
+## How to report a post ?
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/report**
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. post_id: _**id of the post**_
+2. reason
+
+#### `NOTE:`
+ 1. post_id [is required, type: integer]
+ 2. reason [is required, type: String]
+
+> **Now simply send POST REQUEST**
+
+***
+
 ## Bookmarks Endpoint
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/users/user_id/bookmarks/?page=page_number&per_page=total_posts_per_page&type=post-type-slug**
