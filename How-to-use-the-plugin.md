@@ -229,6 +229,25 @@
 
 ***
 
+## How to reorder slides attached to a learning-capsule ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/yka/v1/reorder_slides/**
+
+> **Headers required**
+1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
+2. Content-Type: application/x-www-form-urlencoded
+> **Body Parameters**
+1. slide_ids: slide_1_id, slide_2_id,...
+
+#### `NOTE:`
+1. Slides will be ordered based on their index in the **slide_ids parameter**
+2. Call this api: 
+   1. Whenever slides are **reordered / rearranged** in the client side
+   2. After a slide has been **removed / deleted / detached** from the list of slides
+
+> **Now simply POST THE REQUEST**
+
+
 ## How to detach or delete attachments linked to a conversation / comment / capsule ?
 
 1. Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/media/attachment_id**
