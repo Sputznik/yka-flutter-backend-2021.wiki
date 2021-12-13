@@ -30,6 +30,8 @@
 1. username: **your_username**
 2. new_password
 
+> **Now simply SEND POST REQUEST**
+
 ***
 
 ## Password Validation
