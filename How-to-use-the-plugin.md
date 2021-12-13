@@ -30,7 +30,7 @@
 1. username: **your_username**
 2. new_password
 
-> **Now simply SEND POST REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -41,6 +41,8 @@
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
 1. password: **old_password**
+
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -68,8 +70,7 @@
 2. content
 3. status: publish[by default its draft]
 4. tags: tag_1, tag_2 ,....
-> **Now simply POST THE REQUEST**
-
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -82,7 +83,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -93,7 +94,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -110,7 +111,7 @@
 3. status: publish[by default its draft]
 4. parent: _**conversation_id**_
 5. quoted-comment: _**parent-comment-id**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -123,7 +124,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the comment**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -134,7 +135,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the comment**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
  **Endpoint to fetch comments attached to a conversation https://app.ykasandbox.com/wp-json/wp/v2/yka-comment/?parent=conversation_id**
 
@@ -154,8 +155,7 @@
 4. tags: tag_1, tag_2 ,....
 5. theme: theme_id[must be an integer]
 6. featured_media: uploaded_image_id
-> **Now simply POST THE REQUEST**
-
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -168,7 +168,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. description: **slide description**[optional for cover_image]
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -179,7 +179,7 @@
 > **Body Parameters**
 1. file: _**file_path**_
 2. post: _**id of the conversation**_
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 ***
 
@@ -247,7 +247,7 @@
    1. Whenever slides are **reordered / rearranged** in the client side
    2. After a slide has been **removed / deleted / detached** from the list of slides
 
-> **Now simply POST THE REQUEST**
+> **Now simply send POST REQUEST**
 
 
 ## How to detach or delete attachments linked to a conversation / comment / capsule ?
@@ -313,7 +313,7 @@
     2. Content-Disposition: attachment; filename="filename.jpeg"
     > **Body Parameters**
     1. file: _**file_path**_
-  * > **Now simply POST THE REQUEST**
+  * > **Now simply send POST REQUEST**
 2. **Now update the user display picture by following the steps:**
   * Endpoint **https://app.ykasandbox.com/wp-json/wp/v2/users/user_id**
   * > **Headers required**
