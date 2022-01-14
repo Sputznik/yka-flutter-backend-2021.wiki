@@ -293,12 +293,14 @@
 1. Authorization: Basic _**base64encoded(your_username:your_password)**_ 
 2. Content-Type: application/x-www-form-urlencoded
 > **Body Parameters**
-1. user_device_details[fcm_token]: fcm-token 
-2. user_device_details[login_status]: true / false
+1. user_device_details[device_id]: device-id
+2. user_device_details[fcm_token]: fcm-token 
+3. user_device_details[login_status]: true / false
 
 #### `NOTE:`
- 1. fcm_token [is required, type: String]
- 2. login_status [is required, type: boolean]
+ 1. device_id [is required, type: String] 
+ 2. fcm_token [is required, type: String]
+ 3. login_status [is required, type: boolean]
 
 > **Now simply send PUT REQUEST**
 
